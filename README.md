@@ -24,6 +24,12 @@ and then opens the selected UPI application for payment.
 
 ------------------------------------------------------------------------
 
+<img width="1080" height="2220" alt="Screenshot_1773327935" src="https://github.com/user-attachments/assets/e4c132ce-6707-4d1b-bd01-7e7886e0416e" />
+<img width="1080" height="2220" alt="Screenshot_1773328005" src="https://github.com/user-attachments/assets/578e6d83-ecc4-4fd2-8cc2-507e9d6a8187" />
+<img width="1080" height="2220" alt="Screenshot_1773328021" src="https://github.com/user-attachments/assets/df72dd2e-b8b2-43af-8695-2a28328d4d44" />
+
+------------------------------------------------------------------------
+
 ## 🛠 Tech Stack
 
 -   React Native
@@ -53,7 +59,7 @@ UPIDemoApp │ ├── android\
 
 Clone the repository:
 
-git clone https://github.com/niteshparihariOS/UPIDemoApp.git
+git clone https://github.com/niteshparihariOS/react-native-deep-link-demo
 
 Navigate to project:
 
