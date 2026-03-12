@@ -73,3 +73,14 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+
+
+.nx/cache
+.nx/workspace-data
+
+
+android/app/build
+ios/build
+ios/Pods
+.env
