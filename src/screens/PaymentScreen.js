@@ -39,7 +39,7 @@ const UPI_APPS = [
 ];
 
 const API_URL =
-    'YOUR_URL';
+    'https://dev.paymate.in/beta/PartnerStack/api/v1/CollectPayments';
 
 const PaymentScreen = () => {
     const [selectedApp, setSelectedApp] = useState(null);
@@ -63,6 +63,7 @@ const PaymentScreen = () => {
             pad(now.getSeconds())
         );
     };
+
 
 
     const openUpi = async paymentUrl => {
@@ -162,10 +163,10 @@ const PaymentScreen = () => {
 
                     // ✅ REQUIRED HEADERS
                     MerchantId:
-                        'YOUR_ID',
+                        'D833050E-C073-4A55-BB6D-ECC4AABD1C80',
                     TerminalId:
-                        'YOUR_ID',
-                    BusinessXpressID: 'YOUR_ID',
+                        '47E1303F-1894-4D3C-A9E6-B257051A1DAC',
+                    BusinessXpressID: 'AAAA014TQ7',
                 },
                 body: JSON.stringify(payload),
             });
